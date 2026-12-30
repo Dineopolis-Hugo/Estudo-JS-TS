@@ -34,11 +34,11 @@ Estudos-JS-TS/
 ## 📖 Conteúdos estudados
 
 ### JavaScript
-- [ ] Variáveis e tipos de dados
-- [ ] Operadores
-- [ ] Estruturas condicionais
-- [ ] Estruturas de repetição
-- [ ] Funções
+- [X] Variáveis e tipos de dados
+- [X] Operadores
+- [X] Estruturas condicionais
+- [X] Estruturas de repetição
+- [X] Funções
 - [ ] Arrays e objetos
 - [ ] Manipulação do DOM
 - [ ] Eventos
@@ -56,14 +56,6 @@ Estudos-JS-TS/
 - [ ] Generics
 - [ ] Enums
 - [ ] Módulos
-
-## 🎯 Objetivos
-
-- Construir uma base sólida em JavaScript.
-- Aprender TypeScript e seus recursos de tipagem.
-- Praticar lógica de programação.
-- Aprofundar conhecimentos em desenvolvimento web.
-- Preparar a base para trabalhar com tecnologias como React e Next.js.
 
 ## 📌 Observações
 
